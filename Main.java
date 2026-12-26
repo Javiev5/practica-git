@@ -23,6 +23,13 @@ public class Main {
         a1.carrera = "Software";
         
         a1.imprimir();
+
+        Estudiante a2 = new Estudiante();
+        a2.nombre = "Erik";
+        a2.apellido = "Vergara";
+        a2.cedula = 1111111111;
+        a2.carrera = "Software";
+        a2.imprimir();
         
         Maestro m1 = new Maestro();
         m1.nombre = "Esteban";
