@@ -20,6 +20,7 @@ public class Main {
         a1.nombre  = "Mario";
         a1.apellido = "Palma";
         a1.cedula = 1234567890;
+        a1.carrera = "Software";
         
         a1.imprimir();
         
